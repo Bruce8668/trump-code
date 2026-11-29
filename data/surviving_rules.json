@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-11-28T21:35:48Z",
-    "evolved_rules_added": 47
+    "last_evolution": "2026-11-29T21:35:44Z",
+    "evolved_rules_added": 42
   },
   "rules": [
     {
@@ -13294,6 +13294,31 @@
     },
     {
       "features": [
+        "kw_tariff",
+        "is_friday",
+        "kw_dow_2plus"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "id": "56896637ab00",
+      "n_cond": 3,
+      "train_trades": 6,
+      "train_win_rate": 100.0,
+      "train_avg": 1.904,
+      "test_trades": 5,
+      "test_win_rate": 100.0,
+      "test_avg": 0.564,
+      "combined_score": 100.0,
+      "origin": "crossover",
+      "born_date": "2026-11-29",
+      "weight": 1.0,
+      "parents": [
+        "kw_dow_2plus+kw_thank_you_for_your_attention",
+        "is_friday+kw_corrupt"
+      ]
+    },
+    {
+      "features": [
         "kw_maga",
         "open_ukraine"
       ],
@@ -14878,33 +14903,6 @@
         "kw_tariffs_2plus+open_thank_you_for_your_attention",
         "kw_thank_you_for_your_attention+open_inflation"
       ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "open_inflation",
-        "kw_thank_you_for_your_attention",
-        "open_great"
-      ],
-      "direction": "LONG",
-      "hold": 2,
-      "id": "aa08ea075a1f",
-      "n_cond": 3,
-      "train_trades": 6,
-      "train_win_rate": 83.3,
-      "train_avg": 0.616,
-      "test_trades": 3,
-      "test_win_rate": 100.0,
-      "test_avg": 0.442,
-      "combined_score": 91.7,
-      "origin": "mutation_replace",
-      "born_date": "2026-03-21",
-      "weight": 1.0,
-      "parent": "kw_china+kw_thank_you_for_your_attention+open_inflation",
       "learn_stats": {
         "correct": 0,
         "wrong": 0,
