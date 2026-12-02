@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-01T04:29:08Z",
+    "last_evolution": "2026-12-02T12:16:58Z",
     "evolved_rules_added": 48
   },
   "rules": [
@@ -13341,7 +13341,12 @@
       "origin": "mutation_replace",
       "born_date": "2026-12-01",
       "weight": 1.0,
-      "parent": "kw_agreement+open_china"
+      "parent": "kw_agreement+open_china",
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [
