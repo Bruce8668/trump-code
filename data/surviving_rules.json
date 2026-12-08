@@ -1,8 +1,8 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-06T21:39:19Z",
-    "evolved_rules_added": 48
+    "last_evolution": "2026-12-08T03:23:12Z",
+    "evolved_rules_added": 46
   },
   "rules": [
     {
@@ -13350,6 +13350,31 @@
     },
     {
       "features": [
+        "kw_tariff",
+        "kw_beautiful",
+        "volume_falling_3d"
+      ],
+      "direction": "LONG",
+      "hold": 3,
+      "id": "9316eca0c7b7",
+      "n_cond": 3,
+      "train_trades": 7,
+      "train_win_rate": 100.0,
+      "train_avg": 2.079,
+      "test_trades": 3,
+      "test_win_rate": 100.0,
+      "test_avg": 0.883,
+      "combined_score": 100.0,
+      "origin": "crossover",
+      "born_date": "2026-12-08",
+      "weight": 1.0,
+      "parents": [
+        "kw_beautiful+kw_tariff_2plus",
+        "kw_signed+kw_tariff"
+      ]
+    },
+    {
+      "features": [
         "kw_maga",
         "open_ukraine"
       ],
@@ -14874,35 +14899,6 @@
       "parents": [
         "is_friday+kw_beautiful",
         "kw_energy+kw_perfect"
-      ],
-      "learn_stats": {
-        "correct": 0,
-        "wrong": 0,
-        "streak": 0
-      }
-    },
-    {
-      "features": [
-        "kw_oil",
-        "is_friday"
-      ],
-      "direction": "LONG",
-      "hold": 1,
-      "id": "5483466f3955",
-      "n_cond": 2,
-      "train_trades": 6,
-      "train_win_rate": 83.3,
-      "train_avg": 0.717,
-      "test_trades": 3,
-      "test_win_rate": 100.0,
-      "test_avg": 0.789,
-      "combined_score": 91.7,
-      "origin": "crossover",
-      "born_date": "2026-03-18",
-      "weight": 1.0,
-      "parents": [
-        "is_friday+open_tariff",
-        "kw_oil+kw_russia"
       ],
       "learn_stats": {
         "correct": 0,
