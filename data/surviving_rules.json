@@ -1,7 +1,7 @@
 {
   "meta": {
     "total_surviving": 600,
-    "last_evolution": "2026-12-11T06:58:43Z",
+    "last_evolution": "2026-12-12T06:57:36Z",
     "evolved_rules_added": 48
   },
   "rules": [
@@ -14341,7 +14341,12 @@
       "parents": [
         "kw_interest_rate+kw_signed",
         "kw_perfect+kw_thank_you_for_your_attention"
-      ]
+      ],
+      "learn_stats": {
+        "correct": 0,
+        "wrong": 0,
+        "streak": 0
+      }
     },
     {
       "features": [
